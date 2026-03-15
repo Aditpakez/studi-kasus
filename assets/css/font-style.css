@@ -1,0 +1,17 @@
+/* Gaya Huruf Roboto Regular */
+.roboto-regular {
+    font-family: "Roboto", sans-serif;
+    font-weight: 400;
+}
+
+/* Gaya Huruf Roboto Bold */
+.roboto-bold {
+    font-family: "Roboto", sans-serif;
+    font-weight: 700;
+}
+
+/* Gaya Huruf Playball (Dekoratif) */
+.playball-regular {
+    font-family: "Playball", cursive;
+    font-weight: 400;
+}
